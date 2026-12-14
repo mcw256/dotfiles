@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Katalog skilli</title>
+  <!-- Przed stylami, żeby strona nie mignęła złym motywem -->
+  <script>
+    const savedTheme = localStorage.getItem('skills-catalog-theme');
+    if (savedTheme) document.documentElement.dataset.theme = savedTheme;
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <p class="brand" id="brand">Katalog skilli</p>
+    <nav id="links" aria-label="Główna"></nav>
+    <button class="theme" id="theme" type="button"></button>
+  </header>
+  <main id="page"></main>
+  <div class="toast" id="toast" role="status"></div>
+
+  <!-- data.js powstaje z skills.json przy każdym uruchomieniu skryptu kek-skills-catalog.ps1 -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

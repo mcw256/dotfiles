@@ -1,0 +1,5 @@
+# Skills catalog: the content is different on every computer
+/skills/skills-catalog/skills.json
+/skills/skills-catalog/data.js
+/skills/skills-catalog/logos/*
+!/skills/skills-catalog/logos/.gitkeep
